@@ -7,21 +7,6 @@ Computer Science and Engineering student passionate about backend development, f
 I enjoy building practical software solutions and solving problems through clean, maintainable code.
 
 ---
-
-### Tech Stack
-
-**Languages:** Python · C · C++ · C# · JavaScript · TypeScript · SQL
-
-**Backend:** FastAPI · ASP.NET Core · .NET · Entity Framework Core
-
-**Frontend:** React · HTML · CSS · Bootstrap
-
-**Tools & Databases:** PostgreSQL · MySQL · Docker · Git · GitHub
-
-**AI/ML:** NumPy · Pandas · Deep Learning · ONNX
-
----
-
 ### Featured Projects
 
 **[CodePair](https://github.com/Maruff-Ahmed/CodePair)** — Live Mock Interview Platform
