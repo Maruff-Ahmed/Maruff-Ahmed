@@ -5,7 +5,7 @@
 Computer Science and Engineering student passionate about backend development, full-stack applications, and AI/ML.
 
 I enjoy building practical software solutions and solving problems through clean, maintainable code.
-
+🌐 **Portfolio:** [View My Portfolio]https://marufportfolio.onrender.com
 ---
 ### Featured Projects
 
